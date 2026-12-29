@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Mi agenda</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Mi agenda"><meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icono-180.png"><link rel="icon" type="image/png" href="icono-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="estilo.css">
+</head><body>
+<section id="puerta" hidden></section>
+<div id="todo">
+  <header id="cab"></header>
+  <div id="estado" role="status" hidden></div>
+  <main id="vista"><p class="espera">Abriendo tu agenda…</p></main>
+</div>
+<nav id="tabs" aria-label="Apartados"></nav>
+<button id="mas" type="button" data-a="mas" aria-label="Añadir"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+<dialog id="hoja" aria-labelledby="hojaT"></dialog>
+<div id="tostada" role="status" aria-live="polite"></div>
+<script src="web.js"></script>
+<script src="calculo.js"></script>
+<script src="hoja.js"></script>
+<script src="pantallas.js"></script>
+<script src="app.js"></script>
+</body></html>
